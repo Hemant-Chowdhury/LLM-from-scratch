@@ -14,6 +14,7 @@ The official code is at <https://github.com/rasbt/LLMs-from-scratch>.
 | `ch05_pretraining.ipynb` | Loss, training, pretrained GPT-2 weights |
 | `ch06_classification.ipynb` | Spam classifier, then the same task with LoRA (appendix E of the book) |
 | `ch07_follow_instructions.ipynb` | Instruction fine-tuning: prompt format, padding of batches, training, scores from a local model |
+| `ch07_follow_instructions_colab.ipynb` | The same chapter for Google Colab. It copies `gptlib` from GitHub |
 
 ## Folders
 
